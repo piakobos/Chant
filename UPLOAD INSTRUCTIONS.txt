@@ -1,0 +1,35 @@
+SCHOLA CANTUS - GITHUB UPLOAD INSTRUCTIONS
+8 December 2026
+
+Repository: https://github.com/piakobos/Chant
+Local repository: Schola Cantus\GitHub Upload
+Branch: main
+
+Double-click Update GitHub Apps.cmd in the parent Schola Cantus folder.
+The launcher commits and pushes the prepared Schola Cantus delivery files,
+as well as the existing Scriptorium and Lexicon delivery repositories.
+It uses your existing GitHub sign-in and Git LFS setup.
+
+Only these six public files belong in this repository:
+  .gitattributes
+  .gitignore
+  README.md
+  UPLOAD INSTRUCTIONS.txt
+  release-assets/Schola Cantus Windows.zip
+  release-assets/Schola Cantus Mac.zip
+
+The launcher uploads the ZIPs already in release-assets. It does not rebuild
+the application packages. Refresh the delivery ZIPs after app changes.
+
+Keep Application, Mac, Documentation, Preserved history, personal recordings,
+checksums, and test reports outside this repository. Verification records stay
+in the master project's Preserved history folder.
+
+The two ZIPs use Git LFS, as in the other app delivery repositories. Use the
+README's direct download links to obtain the complete files.
+
+Optional GitHub Release: create a fresh version tag and attach the same two
+ZIPs from release-assets. A normal Git push does not create a tagged release.
+
+Mac validation: the supplied package was assembled on Windows and has not been
+launch-tested on Mac hardware. Preserve that description until tested on a Mac.

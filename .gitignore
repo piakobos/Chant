@@ -1,0 +1,12 @@
+# Only the prepared public delivery files belong in this repository.
+*
+!.gitattributes
+!.gitignore
+!README.md
+!UPLOAD INSTRUCTIONS.txt
+!release-assets/
+release-assets/*
+!release-assets/Schola Cantus Windows.zip
+!release-assets/Schola Cantus Mac.zip
+.DS_Store
+Thumbs.db
